@@ -79,7 +79,3 @@ def lw_encoding(operation, rd, rs1_offset):
     if operation == "lw":
         offset, rs1 = lw_format_decoder(rs1_offset)
         return i_type_encoding(operation, rd, rs1, offset)
-
-print(i_type_encoding("addi", "a0", "a7", "6"))
-
-print(lw_encoding("lw", "a0", "-10(a7)"))
